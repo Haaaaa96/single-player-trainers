@@ -37,3 +37,7 @@ Hookshot v2.3.1 及本项目涉及的 Eden 着色器翻译代码采用 GPL-3.0-o
 ## RiseAloneTrainer
 
 V1.8.2 完整包包含 [BepInEx 6.0.0-be.793](https://github.com/BepInEx/BepInEx/tree/dbc82f05b8ea34833de5b6a723eb60dd8398e0b1)、Doorstop、.NET 运行时和上游 Unity 基础库。随附的第三方许可及对应源码归档位于包内 `BepInEx/licenses`，各组件沿用其原有条款。
+
+## WorldApartMod
+
+v0.2.9 发布包附带改过的 MelonLoader 0.7.3 引导（[Apache-2.0](https://github.com/LavaGang/MelonLoader/tree/v0.7.3)）及其源码改动、Il2CppInterop 1.5.3 源码、.NET 运行库、Cpp2IL 2022.1.0-pre-release.21（MIT）和为 MelonLoader 发布的 Unity 2022.3.43 参考程序集。许可声明、许可证和源码在包内 `LoaderCompatibility/` 与 `MelonLoader/Documentation/`；`LoaderCompatibility/ThirdParty/PACKAGE-NOTES.txt` 列出增删内容。各依赖沿用各自许可。

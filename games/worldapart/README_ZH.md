@@ -4,6 +4,8 @@
 
 《不问凡尘》独立修改器研究归档。结果仅限记录中的环境，不保证其它环境的适配或效果，不提供支持或更新承诺，详见[使用边界](../../TERMS_ZH.md)。
 
+Steam build 27076172 及之后的工作见内置版 [WorldApartMod](../worldapart-mod/README_ZH.md)。
+
 记录日期：**2026-10-01** · Steam Build **25617557** · Windows x64 · 工具界面仍为中文。
 
 [成品归档](https://github.com/Haaaaa96/single-player-trainers/releases/tag/worldapart-v1.3-new) · [操作说明](GUIDE_ZH.md) · [开发记录](DEVLOG_ZH.md) · [源码](../../sources/worldapart) · [构建说明](../../sources/worldapart/BUILD_ZH.md) · [校验值](SHA256SUMS.txt)

@@ -5,6 +5,7 @@
 | 项目 | 实现与构建说明 | 主要边界 |
 |---|---|---|
 | 不问凡尘 | [源码](worldapart) · [构建](worldapart/BUILD_ZH.md) | 部分来自游戏的输入未公开，尝试构建前先看准确缺项。 |
+| WorldApartMod | [源码与构建](worldapart-mod/README_ZH.md) | 未公开一份来自游戏配置的数据表，修改器本体无法直接编译；离线测试可以运行。 |
 | 吾今有世家 | [源码](house-of-legacy) · [构建](house-of-legacy/BUILD_ZH.md) | 需要本地游戏及 BepInEx 程序集，此处不重新分发。 |
 | WulinToyBox | [源码](wulin-toybox) · [构建](wulin-toybox/BUILD_ZH.md) | 需要原加载器及生成的互操作依赖，保留上游 Apache-2.0 声明。 |
 | NX2naviTrainer | [源码](nx2navi) · [构建](nx2navi/BUILD_ZH.md) | 需要 Windows 版 NX2navi 0.6.1 构建工具和匹配的 Switch 2 版 1.1.1 游戏构建缓存。 |

@@ -41,3 +41,7 @@ Hookshot v2.3.1 and the affected Eden shader translator code use GPL-3.0-or-late
 ## RiseAloneTrainer
 
 The V1.8.2 complete package includes [BepInEx 6.0.0-be.793](https://github.com/BepInEx/BepInEx/tree/dbc82f05b8ea34833de5b6a723eb60dd8398e0b1), Doorstop, the .NET runtime and upstream Unity reference libraries. Bundled notices and corresponding source archives are under `BepInEx/licenses` inside the release. Each dependency retains its own terms.
+
+## WorldApartMod
+
+The v0.2.9 release archives include a modified MelonLoader 0.7.3 bootstrap ([Apache-2.0](https://github.com/LavaGang/MelonLoader/tree/v0.7.3)) with its source overlays, Il2CppInterop 1.5.3 source, the .NET runtime, Cpp2IL 2022.1.0-pre-release.21 (MIT) and the Unity 2022.3.43 reference assemblies published for MelonLoader. Notices, licenses and sources are under `LoaderCompatibility/` and `MelonLoader/Documentation/` inside the archives; `LoaderCompatibility/ThirdParty/PACKAGE-NOTES.txt` lists what was added or removed. Each dependency keeps its own terms.

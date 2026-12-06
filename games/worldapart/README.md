@@ -4,6 +4,8 @@
 
 A standalone trainer research archive for **不问凡尘 (WorldApart)**. Results apply only to the recorded environment; compatibility and effects are not guaranteed. No user support or commitment to future updates is offered. See [terms](../../TERMS.md).
 
+For Steam build 27076172 and later work, see the in-game [WorldApartMod](../worldapart-mod/README.md).
+
 Recorded: **2026-10-01** · Steam Build **25617557** · Windows x64 · The tool UI remains in Chinese.
 
 [Binary archive](https://github.com/Haaaaa96/single-player-trainers/releases/tag/worldapart-v1.3-new) · [Guide](GUIDE.md) · [Development notes](DEVLOG.md) · [Source](../../sources/worldapart) · [Build](../../sources/worldapart/BUILD.md) · [Checksums](SHA256SUMS.txt)

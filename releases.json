@@ -201,5 +201,28 @@
     "payload_sha256": {
       "BepInEx/plugins/RiseAlonePlugin.dll": "b9db0b78287ef3b70c790b59e3d517115babde3be3f43725679cef4f2d8d8aa2"
     }
+  },
+  {
+    "game": "worldapart-mod",
+    "version": "0.2.9",
+    "filename": "WorldApartMod-v0.2.9-part1-runtime.7z",
+    "bytes": 21976121,
+    "sha256": "e39e86730bb13c47d3b97512312e3a6a3000a4d8fe5c09c93607052251621cf0",
+    "kind": "complete-part-1-runtime",
+    "tag": "worldapart-mod-v0.2.9",
+    "reference_steam_build": "27076172"
+  },
+  {
+    "game": "worldapart-mod",
+    "version": "0.2.9",
+    "filename": "WorldApartMod-v0.2.9-part2-mod.7z",
+    "bytes": 19753853,
+    "sha256": "8a71206bb7c9e18d7eb4eadd1b73f9f6436669fe610a5ffeffc35f2a8b0a71c1",
+    "kind": "complete-part-2-mod-and-loader",
+    "tag": "worldapart-mod-v0.2.9",
+    "reference_steam_build": "27076172",
+    "payload_sha256": {
+      "放进游戏目录/Mods/WorldApartMod.dll": "849a0397a82c4a6d99c85bffd4cd82c219bc7f61c0b01c8744c6fada7e9e1b6c"
+    }
   }
 ]
