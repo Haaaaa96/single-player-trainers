@@ -12,7 +12,6 @@ This repository keeps selected source snapshots, development notes and versioned
 
 | Project | Archived version | Approach | Explore |
 |---|---|---|---|
-| World Apart / 不问凡尘 | v1.3, read-performance revision | Standalone Python trainer with a shared native broker | [Overview](games/worldapart/README.md) · [Source](sources/worldapart) · [Development log](games/worldapart/DEVLOG.md) · [Artifacts](https://github.com/Haaaaa96/single-player-trainers/releases/tag/worldapart-v1.3-new) |
 | World Apart / 不问凡尘 | WorldApartMod v0.2.9 | MelonLoader 0.7.3 IL2CPP in-game mod; complete loader bundle | [Overview](games/worldapart-mod/README.md) · [Source](sources/worldapart-mod/README.md) · [Development log](games/worldapart-mod/DEVLOG.md) · [Release](https://github.com/Haaaaa96/single-player-trainers/releases/tag/worldapart-mod-v0.2.9) |
 | House of Legacy / 吾今有世家 | v0.3.0, experimental | C# plugin for a Unity Mono game | [Overview](games/house-of-legacy/README.md) · [Source](sources/house-of-legacy) · [Development log](games/house-of-legacy/DEVLOG.md) · [Artifacts](https://github.com/Haaaaa96/single-player-trainers/releases/tag/house-of-legacy-v0.3.0) |
 | Hero's Adventure / 大侠立志传 | WulinToyBox v1.1.0 | Revisions to an existing IL2CPP plugin | [Overview](games/wulin-toybox/README.md) · [Source](sources/wulin-toybox) · [Development log](games/wulin-toybox/DEVLOG.md) · [Artifacts](https://github.com/Haaaaa96/single-player-trainers/releases/tag/wulin-toybox-v1.1.0) |
@@ -28,7 +27,6 @@ The work began with small, local changes to game values and grew into experiment
 
 ## Technical approach
 
-- **World Apart:** Python/Tk UI, IL2CPP metadata and object validation, bounded memory discovery, and a shared native broker for reviewed game calls. Feature-specific checks stay separate from version hints.
 - **House of Legacy:** a BepInEx 5 plugin with guarded edits, pause ownership and input isolation while its window is open.
 - **WulinToyBox:** targeted changes to the upstream plugin's data reads, search, lists, input handling and UI. Original dependencies and licenses remain separate.
 
@@ -50,7 +48,6 @@ README.md / README_ZH.md       English and Chinese entry points
 games/<game>/                 Overview, operating notes and development log
 sources/<game>/               Selected implementation, tests and build notes
 docs/                         Development method and privacy boundaries
-third_party/                  Required licenses and source/build materials
 releases.json                 Archived artifact identities
 ```
 

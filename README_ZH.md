@@ -12,7 +12,6 @@
 
 | 项目 | 归档版本 | 实现方式 | 入口 |
 |---|---|---|---|
-| 不问凡尘 / World Apart | v1.3，同版本读取优化 | Python 独立修改器与共用原生后台 | [项目说明](games/worldapart/README_ZH.md) · [源码](sources/worldapart) · [开发记录](games/worldapart/DEVLOG_ZH.md) · [版本文件](https://github.com/Haaaaa96/single-player-trainers/releases/tag/worldapart-v1.3-new) |
 | 不问凡尘 / World Apart | WorldApartMod v0.2.9 | 基于 MelonLoader 0.7.3 的 IL2CPP 内置修改器，附完整加载器 | [项目说明](games/worldapart-mod/README_ZH.md) · [源码](sources/worldapart-mod/README_ZH.md) · [开发记录](games/worldapart-mod/DEVLOG_ZH.md) · [版本归档](https://github.com/Haaaaa96/single-player-trainers/releases/tag/worldapart-mod-v0.2.9) |
 | 吾今有世家 / House of Legacy | v0.3.0，实验版本 | Unity Mono 游戏中的 C# 插件 | [项目说明](games/house-of-legacy/README_ZH.md) · [源码](sources/house-of-legacy) · [开发记录](games/house-of-legacy/DEVLOG_ZH.md) · [版本文件](https://github.com/Haaaaa96/single-player-trainers/releases/tag/house-of-legacy-v0.3.0) |
 | 大侠立志传 / Hero's Adventure | WulinToyBox v1.1.0 | 既有 IL2CPP 插件的定向修订 | [项目说明](games/wulin-toybox/README_ZH.md) · [源码](sources/wulin-toybox) · [开发记录](games/wulin-toybox/DEVLOG_ZH.md) · [版本文件](https://github.com/Haaaaa96/single-player-trainers/releases/tag/wulin-toybox-v1.1.0) |
@@ -28,7 +27,6 @@
 
 ## 技术方式
 
-- **不问凡尘：** Python/Tk 界面、IL2CPP 元数据与对象校验、有界内存发现，以及统一后台派发已审阅的游戏调用。实际功能保护与版本提示分开处理。
 - **吾今有世家：** BepInEx 5 插件，包含数据修改保护、暂停状态所有权和开窗期间的输入隔离。
 - **WulinToyBox：** 定向修订上游插件的数据读取、搜索、列表、输入处理和界面，原依赖及许可证分别保留。
 
@@ -50,7 +48,6 @@ README.md / README_ZH.md       英文与中文入口
 games/<game>/                 项目介绍、操作说明和开发记录
 sources/<game>/               选定实现、测试及构建说明
 docs/                         开发方式和隐私边界
-third_party/                  必要许可及对应源码／构建材料
 releases.json                 归档文件身份
 ```
 
